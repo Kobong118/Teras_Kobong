@@ -1,0 +1,25 @@
+{
+  "name": "teras-kobong",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www",
+    "_comment": "DEBUG=teras-kobong:* npm start",
+    "dev": "nodemon ./bin/www",
+    "build:css": "tailwindcss -i ./src/input.css -o ./public/stylesheets/style.css --minify --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "ejs": "^3.1.10",
+    "express": "^4.22.1",
+    "express-ejs-layouts": "^2.5.1",
+    "http-errors": "~1.6.3",
+    "morgan": "^1.10.1",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
